@@ -27,10 +27,9 @@ body {
 }
 
 .scene {
-
-  /* height:300vh; */
   position: relative;
-
+  height: 100%;
+  overflow: hidden;
 }
 
 .title {
