@@ -10,7 +10,7 @@ body {
   overflow-x: hidden;
 
 }
-
+#root{height: 100%; width: 100%;}
 html,
 body {
   /* Prevents the viewport from bouncing or pulling past boundaries */

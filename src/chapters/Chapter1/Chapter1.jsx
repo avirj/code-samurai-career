@@ -73,7 +73,7 @@ function ChapterOne({ onFinish, onShieldUnlocked }) {
     }, [onFinish, onShieldUnlocked]);
 
     return (
-        <div className="chapter-container" style={{ position: "relative", width: "100vw", height: "100vh", overflow: "hidden" }}>
+        <div className="chapter-container" style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden" }}>
             {blackout && <div className="blackout center"></div>}
             {finalSkills && (
                 <div className="final-skills">

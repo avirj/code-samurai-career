@@ -88,7 +88,7 @@ function Mission({ onFinish, onShieldUnlocked, missionTitle, tasks = [], chapter
     };
 
     return (
-        <div className="chapter-container" style={{ position: "relative", width: "100vw", height: "100vh", overflow: "hidden" }}>
+        <div className="chapter-container" style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden" }}>
 
             {showIntro && (
                 <ChapterIntro
@@ -136,8 +136,8 @@ function Mission({ onFinish, onShieldUnlocked, missionTitle, tasks = [], chapter
                     position: fixed;
                     top: 0px;
                     left: 0px;
-                    width: 100vw;
-                    height: 100vh;
+                    width: 100%;
+                    height: 100%;
                     z-index: 3000;
                     display: flex;
                     align-items: center;
