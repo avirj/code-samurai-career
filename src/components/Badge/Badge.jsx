@@ -19,7 +19,7 @@ function Badge({ count = 0 }) {
         top: "0px",
         left: "0px",
         zIndex: "2000",
-        padding: "16px 6px",
+        padding: "8px 6px",
         display: "flex",
         gap: "2px"
     };
