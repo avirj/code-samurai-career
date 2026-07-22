@@ -11,6 +11,21 @@ body {
 
 }
 
+html,
+body {
+  /* Prevents the viewport from bouncing or pulling past boundaries */
+  overscroll-behavior-y: none;
+
+  /* Ensures the body fits the mobile screen perfectly without overflow */
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  /* Prevents accidental horizontal shifting if items slightly misalign */
+  overflow-x: hidden;
+}
+
 .scene {
 
   /* height:300vh; */
