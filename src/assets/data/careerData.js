@@ -1,4 +1,4 @@
-{
+export const careerData = {
   "WildJasmine": {
     "tasks": [
       {

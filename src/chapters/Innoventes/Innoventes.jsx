@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Mission from "../../components/Mission/Mission";
-import careerData from "../../assets/data/careerData.json"
+import {careerData} from "../../assets/data/careerData"
 
 function Innoventes({ onFinish, onShieldUnlocked }) {
     const missionTitle = "Chapter : Innoventes Technologies, 2021";

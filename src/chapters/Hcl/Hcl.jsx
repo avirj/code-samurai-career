@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Mission from "../../components/Mission/Mission";
-import careerData from "../../assets/data/careerData.json"
+import {careerData} from "../../assets/data/careerData"
 
 function Hcl({ onFinish, onShieldUnlocked }) {
     const missionTitle = "Chapter : Hcl Tech, 2022";

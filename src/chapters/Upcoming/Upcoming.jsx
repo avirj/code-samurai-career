@@ -4,7 +4,7 @@ import Badge from "../../components/Badge/Badge";
 import TaskBoard from "../../components/TaskBoard/TaskBoard";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faListAlt, faTimes } from "@fortawesome/free-solid-svg-icons";
-import careerData from "../../assets/data/careerData.json";
+import {careerData} from "../../assets/data/careerData";
 import AchievementsBoard from "../../components/AchievementsBoard/AchievementsBoard"
 import SkillsBoard from "../../components/SkillsBoard/SkillsBoard";
 import "./Upcoming.css";
