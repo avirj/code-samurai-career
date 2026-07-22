@@ -30,23 +30,29 @@ function Intro({ onFinish }) {
   }, [phase]);
 
   return (
-    <div className="intro-container">
+    <div className="intro-container" onClick={handleClick}>
       <div
         className={`fog ${phase === "walking"
-            ? "fog-clear"
-            : phase === "title" || phase === "stand" || phase === "title-fade"
-              ? "opacity-0-ease"
-              : ""
+          ? "fog-clear"
+          : phase === "title" || phase === "stand" || phase === "title-fade"
+            ? "opacity-0-ease"
+            : ""
           }`}
       ></div>
 
       {phase === "idle" && (
-        <p
-          style={{ position: "relative", zIndex: 99, cursor: "pointer" }}
-          onClick={handleClick}
-        >
-          Click or press Enter to unfold the story
-        </p>
+        <>
+          <p className="desktopText"
+            style={{ position: "relative", zIndex: 99 }}
+          >
+            Click or press Enter to unfold the story
+          </p>
+          <p className="mobileText"
+            style={{ position: "relative", zIndex: 99 }}
+          >
+            Tap on Screen to unfold the story
+          </p>
+        </>
       )}
 
       <Samurai state={phase} />

@@ -42,50 +42,50 @@
 
 /* Fog layer */
 .fog {
-  position: absolute;
-  top: 0;
-  left: -50%;
-  width: 200%;
-  height: 100%;
-  background: radial-gradient(
-    ellipse at center, 
-    rgba(255, 150, 60, 0.45) 0%, 
-    rgba(200, 110, 40, 0.25) 50%, 
-    rgba(140, 90, 50, 0.08) 75%, 
-    transparent 95%
-  );
-  opacity: 1;
-  filter: blur(35px);
-  z-index: 20;
-  pointer-events: none;
-  animation: gentleDrift 22s ease-in-out infinite alternate;
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 200%;
+    height: 100%;
+    background: radial-gradient(ellipse at center,
+            rgba(255, 150, 60, 0.45) 0%,
+            rgba(200, 110, 40, 0.25) 50%,
+            rgba(140, 90, 50, 0.08) 75%,
+            transparent 95%);
+    opacity: 1;
+    filter: blur(35px);
+    z-index: 20;
+    pointer-events: none;
+    animation: gentleDrift 22s ease-in-out infinite alternate;
 }
 
 .fog-clear {
-  animation: fogFade 2.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    animation: fogFade 2.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
 }
 
 @keyframes gentleDrift {
-  0% {
-    transform: translateX(-4%) scale(1) rotate(0deg);
-    opacity: 0.85;
-  }
-  100% {
-    transform: translateX(8%) scale(1.03) rotate(1deg);
-    opacity: 0.65;
-  }
+    0% {
+        transform: translateX(-4%) scale(1) rotate(0deg);
+        opacity: 0.85;
+    }
+
+    100% {
+        transform: translateX(8%) scale(1.03) rotate(1deg);
+        opacity: 0.65;
+    }
 }
 
 @keyframes fogFade {
-  from {
-    opacity: 0.85;
-    filter: blur(35px);
-  }
-  to {
-    opacity: 0;
-    filter: blur(75px);
-    transform: scale(1.1);
-  }
+    from {
+        opacity: 0.85;
+        filter: blur(35px);
+    }
+
+    to {
+        opacity: 0;
+        filter: blur(75px);
+        transform: scale(1.1);
+    }
 }
 
 .opacity-0-ease {
@@ -93,4 +93,23 @@
     pointer-events: none;
     visibility: hidden;
     transition: opacity 0.5s ease;
+}
+
+.desktopText {
+    display: block;
+}
+
+.mobileText {
+    display: none;
+}
+
+/* On small screens (mobile) */
+@media (max-width: 768px) {
+    .desktopText {
+        display: none;
+    }
+
+    .mobileText {
+        display: block;
+    }
 }
