@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Mission from "../../components/Mission/Mission";
-import ChapterDetails from "../../assets/data/chapter.json"
+import careerData from "../../assets/data/careerData.json"
 
 function Wildjasmine({ onFinish, onShieldUnlocked }) {
     const missionTitle = "Chapter : Wildjasmine Technologies, 2018";
@@ -8,8 +8,8 @@ function Wildjasmine({ onFinish, onShieldUnlocked }) {
     return (
         <Mission
             missionTitle={missionTitle}
-            tasks={ChapterDetails.WildJasmine.tasks}
-            chapterPowers={ChapterDetails.WildJasmine.skillsUnlocked}
+            tasks={careerData.WildJasmine.tasks}
+            chapterPowers={careerData.WildJasmine.achievementsUnlocked}
             onFinish={onFinish}
             onShieldUnlocked={onShieldUnlocked}
         />

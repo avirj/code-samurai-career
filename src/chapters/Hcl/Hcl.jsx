@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Mission from "../../components/Mission/Mission";
-import ChapterDetails from "../../assets/data/chapter.json"
+import careerData from "../../assets/data/careerData.json"
 
 function Hcl({ onFinish, onShieldUnlocked }) {
     const missionTitle = "Chapter : Hcl Tech, 2022";
@@ -8,8 +8,8 @@ function Hcl({ onFinish, onShieldUnlocked }) {
     return (
         <Mission
             missionTitle={missionTitle}
-            tasks={ChapterDetails.HCL.tasks}
-            chapterPowers={ChapterDetails.HCL.skillsUnlocked}
+            tasks={careerData.HCL.tasks}
+            chapterPowers={careerData.HCL.achievementsUnlocked}
             onFinish={onFinish}
             onShieldUnlocked={onShieldUnlocked}
         />

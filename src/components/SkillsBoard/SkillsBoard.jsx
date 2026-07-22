@@ -1,22 +1,39 @@
 import React from "react";
 import "./SkillsBoard.css";
 
-function SkillsBoard({ skills, titleText = 'SKILLS UNLOCKED' }) {
+function SkillsBoard({ categories = {}, titleText = 'SAMURAI SKILL TREE' }) {
+  const categoryKeys = Object.keys(categories);
+
   return (
-    <div className="skill-board">
-      <div className="skill-board-glowing-backdrop"></div>
+    <div className="skills-tree-board">
+      <div className="skills-board-glowing-backdrop"></div>
 
-      <h2 className="skill-board-heading">{titleText}</h2>
+      <h2 className="skills-board-heading">{titleText}</h2>
 
-      <div className="skill-grid">
-        {skills.map((skill, i) => (
-          <div
-            key={i}
-            className="skill-box"
-            style={{ "--boxDelay": `${i * 0.05}s` }}
+      <div className="skills-category-stream-grid">
+        {categoryKeys.map((category, catIdx) => (
+          <div 
+            key={category} 
+            className="skills-category-group-card"
+            style={{ "--groupDelay": `${catIdx * 0.15}s` }}
           >
-            <div className="skill-badge-blue-glow"></div>
-            <span className="skill-badge-text-render">{skill}</span>
+            <div className="category-header-row">
+              <span className="category-node-pointer">◆</span>
+              <h3 className="category-type-title">{category}</h3>
+            </div>
+            
+            <div className="category-sub-skills-flex-wrap">
+              {categories[category].map((skill, skillIdx) => (
+                <div 
+                  key={skillIdx} 
+                  className="sub-skill-node-tag"
+                  style={{ "--tagDelay": `${skillIdx * 0.04}s` }}
+                >
+                  <div className="skill-tag-emerald-glow"></div>
+                  <span className="skill-tag-text-render">{skill}</span>
+                </div>
+              ))}
+            </div>
           </div>
         ))}
       </div>

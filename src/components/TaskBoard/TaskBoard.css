@@ -199,3 +199,16 @@
 .task-grid::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 95, 0, 0.6);
 }
+
+.task-grid {
+  animation: lockScrollDuringIntro 2s step-end forwards;
+}
+
+@keyframes lockScrollDuringIntro {
+  0% {
+    overflow-y: hidden;
+  }
+  100% {
+    overflow-y: auto;
+  }
+}

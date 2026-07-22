@@ -35,7 +35,7 @@ function Intro({ onFinish }) {
         className={`fog ${phase === "walking"
             ? "fog-clear"
             : phase === "title" || phase === "stand" || phase === "title-fade"
-              ? "opacity-0"
+              ? "opacity-0-ease"
               : ""
           }`}
       ></div>

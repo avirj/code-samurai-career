@@ -14,6 +14,7 @@ import {
     faCode
 } from '@fortawesome/free-solid-svg-icons';
 import { faCodepen } from '@fortawesome/free-brands-svg-icons';
+import CombatEffects from "../CombatEffects/CombatEffects";
 
 const iconMap = {
     task: faTasks,
@@ -95,6 +96,8 @@ function Mission({ onFinish, onShieldUnlocked, missionTitle, tasks = [], chapter
                     onComplete={handleIntroComplete}
                 />
             )}
+
+            <CombatEffects isActive={samuraiState === "fighting"} />
 
             <div style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)", zIndex: 50 }}>
                 <Samurai state={samuraiState} />

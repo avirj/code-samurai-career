@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Mission from "../../components/Mission/Mission";
-import ChapterDetails from "../../assets/data/chapter.json"
+import careerData from "../../assets/data/careerData.json"
 
 function Innoventes({ onFinish, onShieldUnlocked }) {
     const missionTitle = "Chapter : Innoventes Technologies, 2021";
@@ -8,8 +8,8 @@ function Innoventes({ onFinish, onShieldUnlocked }) {
     return (
         <Mission
             missionTitle={missionTitle}
-            tasks={ChapterDetails.Innoventes.tasks}
-            chapterPowers={ChapterDetails.Innoventes.skillsUnlocked}
+            tasks={careerData.Innoventes.tasks}
+            chapterPowers={careerData.Innoventes.achievementsUnlocked}
             onFinish={onFinish}
             onShieldUnlocked={onShieldUnlocked}
         />

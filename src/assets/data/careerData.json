@@ -42,7 +42,7 @@
         "solution": "Optimized dashboard rendering by reducing unnecessary component updates and improving data-fetching efficiency."
       }
     ],
-    "skillsUnlocked": [
+    "achievementsUnlocked": [
       "⚡ JavaScript Fundamentals Mastered",
       "⚡ React Core Mastered",
       "⚡ Semantic HTML Learned",
@@ -55,7 +55,6 @@
       "⚡ Performance Tuning"
     ]
   },
-
   "Innoventes": {
     "tasks": [
       {
@@ -99,7 +98,7 @@
         "solution": "Optimized React rendering by minimizing unnecessary re-renders and improving API data fetching strategies."
       }
     ],
-    "skillsUnlocked": [
+    "achievementsUnlocked": [
       "⚡ Advanced React Patterns",
       "⚡ Node.js Forged",
       "⚡ Express.js Mastered",
@@ -112,7 +111,6 @@
       "⚡ Product Engineering Mindset"
     ]
   },
-
   "HCL": {
     "tasks": [
       {
@@ -156,7 +154,7 @@
         "solution": "Refactored legacy Apache Superset customizations into modular, maintainable components while improving scalability and simplifying future feature development."
       }
     ],
-    "skillsUnlocked": [
+    "achievementsUnlocked": [
       "⚡ Apache Superset Mastery",
       "⚡ Angular Techniques Learned",
       "⚡ Geospatial Engineering",
@@ -169,6 +167,70 @@
       "⚡ Enterprise Performance Tuning",
       "⚡ Frontend Architecture",
       "⚡ Technical Leadership"
+    ]
+  },
+  "skillTree": {
+    "Frontend": [
+      "React.js",
+      "Angular",
+      "JavaScript",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
+      "SASS",
+      "LESS",
+      "Redux",
+      "Redux Toolkit",
+      "Redux Persist",
+      "Redux Saga"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Axios"
+    ],
+    "Databases": [
+      "MongoDB",
+      "Firestore",
+      "ClickHouse",
+      "SQL",
+      "Trino",
+      "MinIO"
+    ],
+    "Geospatial": [
+      "Mapbox GL",
+      "OpenLayers",
+      "Turf.js",
+      "GeoTIFF.js"
+    ],
+    "Analytics": [
+      "Apache Superset",
+      "Chart.js"
+    ],
+    "Devops": [
+      "Docker",
+      "Kubernetes",
+      "Helm",
+      "AWS",
+      "Nginx",
+      "Jenkins",
+      "CI/CD"
+    ],
+    "Engineering": [
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "Jest",
+      "React Testing Library",
+      "Sentry",
+      "Performance Optimization",
+      "Accessibility",
+      "Atomic Design",
+      "BEM",
+      "OOCSS",
+      "SMACSS",
+      "Agile / Scrum"
     ]
   }
 }

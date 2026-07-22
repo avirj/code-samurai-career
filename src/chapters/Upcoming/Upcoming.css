@@ -109,7 +109,7 @@
   font-weight: bold;
   text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
   max-width: 460px;
-  margin: 0 0 30px 0;
+  margin: 0 0 15px 0;
 }
 
 .finish-journey-btn {
@@ -147,8 +147,8 @@
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
-.stats-view-toggle-btn.text-orange {
-  color: #ff5f00;
+.stats-view-toggle-btn.text-amber {
+  color: #ffaa00;
   filter: drop-shadow(0 0 4px rgba(255, 95, 0, 0.4));
 }
 
@@ -157,10 +157,38 @@
   filter: drop-shadow(0 0 4px rgba(255, 204, 0, 0.4));
 }
 
-.stats-view-toggle-btn:hover {
+.stats-view-toggle-btn.text-blue {
   color: #00ffff;
+  filter: drop-shadow(0 0 4px rgba(0, 210, 255, 0.4));
+}
+
+.stats-view-toggle-btn.text-green {
+  color: #00ff77;
+  filter: drop-shadow(0 0 4px rgba(0, 255, 119, 0.4));
+}
+
+.stats-view-toggle-btn.text-amber:hover {
+  color: #ffffff;
   transform: scale(1.15);
-  filter: drop-shadow(0 0 6px rgba(0, 255, 255, 0.6));
+  filter: drop-shadow(0 0 6px #ffaa00);
+}
+
+.stats-view-toggle-btn.text-gold:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 6px #ffcc00);
+}
+
+.stats-view-toggle-btn.text-blue:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 6px #00ffff);
+}
+
+.stats-view-toggle-btn.text-green:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 6px #00ff77);
 }
 
 .fixed-modal-wrapper-layer {
@@ -330,21 +358,66 @@
   box-shadow: 0 0 15px #00d2ff;
 }
 
+.close-modal-trigger-btn.green-theme {
+  border-color: rgba(0, 255, 119, 0.3);
+  color: #00ff77;
+}
+
+.close-modal-trigger-btn.green-theme:hover {
+  background: #00ff77;
+  color: #020804;
+  border-color: #00ff77;
+  box-shadow: 0 0 15px #00ff77;
+}
+
 @keyframes runStageOne {
-  0% { opacity: 0; transform: translate(-50%, -45%); filter: blur(4px); }
-  8% { opacity: 1; transform: translate(-50%, -50%); filter: blur(0); }
-  92% { opacity: 1; transform: translate(-50%, -50%); filter: blur(0); }
-  100% { opacity: 0; transform: translate(-50%, -55%); filter: blur(4px); }
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+    filter: blur(4px);
+  }
+
+  8% {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    filter: blur(0);
+  }
+
+  92% {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -55%);
+    filter: blur(4px);
+  }
 }
 
 @keyframes fadeInStageTwo {
-  from { opacity: 0; transform: translate(-50%, -48%); filter: blur(4px); }
-  to { opacity: 1; transform: translate(-50%, -50%); filter: blur(0); }
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    filter: blur(0);
+  }
 }
 
 @keyframes modalFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes skillBadgePop {
@@ -354,4 +427,57 @@
   }
 }
 
+.recruit-samurai-btn {
+  background: linear-gradient(135deg, rgba(5, 11, 20, 0.9) 0%, rgba(13, 27, 42, 0.9) 100%);
+  border: 1.5px solid #00ffff;
+  color: #00ffff;
+  padding: 10px 22px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.15), inset 0 0 6px rgba(0, 210, 255, 0.05);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-top: 6px;
+  text-shadow: 0 0 4px rgba(0, 255, 255, 0.4);
+  animation: recruitButtonPulse 2.5s infinite alternate;
+}
 
+.recruit-samurai-btn:hover {
+  background: linear-gradient(135deg, rgba(13, 27, 42, 0.95) 0%, rgba(27, 38, 59, 0.95) 100%);
+  border-color: #00d2ff;
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.3), inset 0 0 8px rgba(0, 210, 255, 0.1);
+  transform: translateY(-1px);
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+.recruit-samurai-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@keyframes recruitButtonPulse {
+  0% {
+    border-color: #00beed;
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.15);
+  }
+
+  100% {
+    border-color: #d65300;
+    color: #e0e0e0;
+    box-shadow: 0 0 12px rgba(255, 95, 0, 0.25);
+    text-shadow: 0 0 4px rgba(240, 240, 240, 0.4);
+  }
+}
+
+@media (max-width: 768px) {
+  .recruit-samurai-btn {
+    font-size: 11px;
+    padding: 10px 18px;
+    width: 100%;
+    max-width: 400px;
+    letter-spacing: 1px;
+  }
+}

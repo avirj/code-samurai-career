@@ -38,7 +38,7 @@ function AchievementUnlocked({ achievements = [], onAllComplete }) {
         </div>
         
         <div className="power-text-layout">
-          <span className="power-alert-badge">SKILLS UNLOCKED</span>
+          <span className="power-alert-badge">ACHIEVEMENT UNLOCKED</span>
           <h3 className="power-title-string">{achievements[visibleIndex]}</h3>
         </div>
       </div>
