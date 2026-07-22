@@ -1,0 +1,12 @@
+.sprite {
+  display: inline-block;
+  background: url('samuraiPower.png') no-repeat;
+  width: 285px;
+  height: 438px;
+}
+.sprite-0 { background-position: -0px -0px; }
+.sprite-1 { background-position: -285px -0px; }
+.sprite-2 { background-position: -570px -0px; }
+.sprite-3 { background-position: -855px -0px; }
+.sprite-4 { background-position: -1140px -0px; }
+.sprite-5 { background-position: -1425px -0px; }

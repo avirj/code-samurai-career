@@ -1,0 +1,59 @@
+.timeline-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  position: fixed;
+  left: 0;
+  height:240px; /* full viewport height */
+}
+
+.timeline-bar {
+  width: 12px;
+  height: 100%;
+  background: #000; /* dark background for future years */
+  border-radius: 6px;
+  position: relative;
+  margin-right: 20px;
+  overflow: hidden;
+}
+
+.timeline-progress {
+  position: absolute;
+  top: 0; /* fill from top down */
+  width: 100%;
+  background: linear-gradient(to bottom, #00f, #0ff); /* gradient for completed years */
+  transition: height 2s ease;
+  overflow: hidden;
+}
+
+.liquid {
+  position: absolute;
+  top: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.3), transparent 70%);
+  animation: wave 3s linear infinite;
+}
+
+@keyframes wave {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.timeline-years {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* spread years top to bottom */
+  height: 100%;
+}
+
+.timeline-year {
+  font-size: 14px;
+  color: #888;
+  transition: color 0.5s ease;
+}
+
+.timeline-year.active {
+  color: #fff;
+  font-weight: bold;
+}

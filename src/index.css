@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  background: #000;
+  overflow-x: hidden;
+
+}
+
+.scene {
+
+  /* height:300vh; */
+  position: relative;
+
+}
+
+.title {
+
+  position: fixed;
+
+  top: 45%;
+
+  width: 100%;
+
+  text-align: center;
+
+  color: white;
+
+  font-size: 70px;
+
+  letter-spacing: 10px;
+
+  opacity: 0;
+
+  font-family: serif;
+}
+
+.center {
+  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.opacity-0 {
+  opacity: 0 !important;
+}
+
+.opacity-1 {
+  opacity: 1 !important;
+}

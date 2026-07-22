@@ -1,0 +1,25 @@
+.sprite {
+  display: inline-block;
+  background: url('spritesheet.png') no-repeat;
+  width: 329px;
+  height: 290px;
+}
+.sprite-0 { background-position: -0px -0px; }
+.sprite-1 { background-position: -329px -0px; }
+.sprite-2 { background-position: -658px -0px; }
+.sprite-3 { background-position: -987px -0px; }
+.sprite-4 { background-position: -1316px -0px; }
+.sprite-5 { background-position: -1645px -0px; }
+.sprite-6 { background-position: -1974px -0px; }
+.sprite-7 { background-position: -2303px -0px; }
+.sprite-8 { background-position: -2632px -0px; }
+.sprite-9 { background-position: -2961px -0px; }
+.sprite-10 { background-position: -3290px -0px; }
+.sprite-11 { background-position: -3619px -0px; }
+.sprite-12 { background-position: -3948px -0px; }
+.sprite-13 { background-position: -4277px -0px; }
+.sprite-14 { background-position: -4606px -0px; }
+.sprite-15 { background-position: -4935px -0px; }
+.sprite-16 { background-position: -5264px -0px; }
+.sprite-17 { background-position: -5593px -0px; }
+.sprite-18 { background-position: -5922px -0px; }

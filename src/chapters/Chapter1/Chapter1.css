@@ -1,0 +1,211 @@
+.chapter-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.samurai-window {
+    z-index: 10;
+}
+
+.skill {
+    position: absolute;
+    top: -120px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.5);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    --orbitRadius: 150px;
+    --orbitRadiusInvert: -150px;
+    --absorbRadius: 100px;
+    --absorbRadiusInvert: -100px;
+    animation: cosmicOrbitAbsorb 8s forwards, twinkle 3s infinite, pulse 2s infinite alternate;
+}
+
+.skill-html {
+    background: radial-gradient(circle, rgba(227, 79, 38, 0.9) 0%, rgba(255, 255, 255, 0.1) 70%);
+}
+
+.skill-css {
+    background: radial-gradient(circle, rgba(21, 114, 182, 0.9) 0%, rgba(255, 255, 255, 0.1) 70%);
+}
+
+.skill-javascript {
+    background: radial-gradient(circle, rgba(240, 219, 79, 0.9) 0%, rgba(255, 255, 255, 0.1) 70%);
+}
+
+.skill-react {
+    background: radial-gradient(circle, rgba(97, 218, 251, 0.9) 0%, rgba(255, 255, 255, 0.1) 70%);
+}
+
+@keyframes cosmicOrbitAbsorb {
+    0% {
+        top: -120px;
+        opacity: 0;
+        transform: translateX(-50%) scale(0.5);
+    }
+    20% {
+        top: 25vh;
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+    }
+    40% {
+        top: 50vh;
+        opacity: 1;
+        transform: translateY(-50%) rotate(0deg) translateX(var(--orbitRadius)) rotate(0deg) scale(1.1);
+    }
+    60% {
+        top: 50vh;
+        opacity: 1;
+        transform: translateY(-50%) rotate(180deg) translateX(var(--orbitRadius)) rotate(-180deg) scale(1);
+    }
+    80% {
+        top: 50vh;
+        opacity: 0.8;
+        transform: translateY(-50%) rotate(270deg) translateX(var(--absorbRadius)) rotate(-270deg) scale(0.8);
+    }
+    100% {
+        top: 50vh;
+        opacity: 0;
+        transform: translateY(-50%) translate(-50%, -50%) scale(0.1);
+    }
+}
+
+@keyframes pulse {
+    from {
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.7), 0 0 40px rgba(255, 255, 255, 0.5);
+    }
+    to {
+        box-shadow: 0 0 40px rgba(255, 255, 255, 1), 0 0 80px rgba(255, 255, 255, 0.8);
+    }
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.blackout {
+  width: 300px;
+  height: 500px;
+  background: black;
+  z-index: 9999;
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.final-skills {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+
+.skill-final {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: glow 2s infinite alternate;
+  transition: transform 1s ease;
+}
+
+.skill-final:nth-child(1) { transform: translate(-150px, -50%) scale(1); }
+.skill-final:nth-child(2) { transform: translate(50px, -150px) scale(1); }
+.skill-final:nth-child(3) { transform: translate(150px, 50px) scale(1); }
+.skill-final:nth-child(4) { transform: translate(-50px, 150px) scale(1); }
+
+.skill-final.blast {
+  transform: translate(-50%, -50%) scale(1);
+  animation: expandBlast 2s forwards 1s;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px rgba(255,255,255,0.5); }
+  to   { box-shadow: 0 0 30px rgba(255,255,255,1); }
+}
+
+@keyframes expandBlast {
+  to {
+    transform: translate(-50%, -50%) scale(20);
+    opacity: 0;
+  }
+}
+
+.chapter-blast {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: white;
+  z-index: 2000;
+  animation: fadeWhite 1s forwards;
+}
+
+@keyframes fadeWhite {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .skill {
+    width: 40px;
+    height: 40px;
+    --orbitRadius: 75px;
+    --orbitRadiusInvert: -75px;
+    --absorbRadius: 40px;
+    --absorbRadiusInvert: -40px;
+  }
+  
+  .final-skills {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .skill-final {
+    width: 45px;
+    height: 45px;
+  }
+
+  .skill-final:nth-child(1) { transform: translate(-80px, -50%) scale(1); }
+  .skill-final:nth-child(2) { transform: translate(20px, -80px) scale(1); }
+  .skill-final:nth-child(3) { transform: translate(80px, 20px) scale(1); }
+  .skill-final:nth-child(4) { transform: translate(-20px, 80px) scale(1); }
+  
+  /* 
+    CRITICAL MOBILE OVERRIDE FIX: 
+    Forces all dynamic layout indexing children components to collapse dead-center 
+    during the blast stage, bypassing the responsive positional spacing rules!
+  */
+  .skill-final:nth-child(1).blast,
+  .skill-final:nth-child(2).blast,
+  .skill-final:nth-child(3).blast,
+  .skill-final:nth-child(4).blast {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}

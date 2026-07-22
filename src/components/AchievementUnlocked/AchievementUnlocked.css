@@ -1,0 +1,106 @@
+/* AchievementUnlocked.css */
+
+.achievement-overlay-node {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2500; /* Layers directly over the completed TaskBoard component layout */
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glowing Blue Power Notification Card Frame */
+.power-unlock-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, rgba(10, 24, 43, 0.95) 0%, rgba(2, 8, 16, 0.98) 100%);
+  border: 2px solid #00d2ff;
+  box-shadow: 0 0 25px rgba(0, 210, 255, 0.4), inset 0 0 15px rgba(0, 210, 255, 0.2);
+  padding: 16px 28px;
+  border-radius: 12px;
+  width: 420px;
+  overflow: hidden;
+  animation: slidePowerUpIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards,
+             slidePowerUpOut 0.5s cubic-bezier(0.6, -0.28, 0.735, 0.045) forwards 2.7s;
+}
+
+/* Neon Electrical Icon Slot */
+.power-icon-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid #00d2ff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.3);
+}
+
+.power-lightning-bolt {
+  color: #00ffff;
+  font-size: 24px;
+  filter: drop-shadow(0 0 6px #00d2ff);
+  animation: powerPulse 1s ease-in-out infinite alternate;
+}
+
+/* Text Core Alignment Blocks */
+.power-text-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.power-alert-badge {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #00ffff;
+  text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.power-title-string {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+/* Moving Cybernetic Laser Line Grid Overlay */
+.cyber-grid-scan {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 210, 255, 0.15), transparent);
+  transform: skewX(-25deg);
+  animation: laserScan 2s infinite linear;
+}
+
+/* --- PERSISTENT KEYFRAMES RENDERING --- */
+@keyframes slidePowerUpIn {
+  0% { transform: translateY(50px) scale(0.9); opacity: 0; filter: blur(4px); }
+  100% { transform: translateY(0) scale(1); opacity: 1; filter: blur(0); }
+}
+
+@keyframes slidePowerUpOut {
+  0% { transform: translateY(0) scale(1); opacity: 1; filter: blur(0); }
+  100% { transform: translateY(-40px) scale(0.9); opacity: 0; filter: blur(4px); }
+}
+
+@keyframes powerPulse {
+  from { filter: drop-shadow(0 0 4px #00d2ff); }
+  to { filter: drop-shadow(0 0 12px #00ffff) brightness(1.2); }
+}
+
+@keyframes laserScan {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}

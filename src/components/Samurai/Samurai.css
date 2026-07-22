@@ -1,0 +1,62 @@
+.sprite-walk {
+    width: 180px;
+    height: 371px;
+    background: url('../../assets/characters/samuraiWalk.png') no-repeat;
+    animation: walkCycle 1.2s steps(5) infinite;
+}
+
+@keyframes walkCycle {
+    from {
+        background-position: 0px 0px;
+    }
+
+    to {
+        background-position: -900px 0px;
+    }
+}
+
+.sprite-stand {
+    width: 180px;
+    height: 371px;
+    background: url('../../assets/characters/sprite-frame-1.png') no-repeat;
+}
+
+.sprite-power {
+    width: 285px;
+    height: 438px;
+    background: url('../../assets/characters/samuraiPower.png') no-repeat;
+    animation: powerCycle 2s steps(5) forwards;
+}
+
+@keyframes powerCycle {
+    from {
+        background-position: 0px 0px;
+    }
+
+    to {
+        background-position: -1425px 0px;
+    }
+}
+
+.sprite-standWithSword {
+    width: 329px;
+    height: 290px;
+    background: url('../../assets/characters/samuraiStandSword.png') no-repeat;
+}
+
+.sprite-fighting {
+    width: 329px;
+    height: 290px;
+    background: url('../../assets/characters/samuraiFight.png') no-repeat;
+    animation: fighting 7s steps(17) forwards;
+}
+
+@keyframes fighting {
+    from {
+        background-position: 0px 0px;
+    }
+
+    to {
+        background-position: -5593px 0px;
+    }
+}
